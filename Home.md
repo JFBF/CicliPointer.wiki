@@ -1,0 +1,3 @@
+* Felipe Bautista
+
+Soy estudiante de ingeniería de sistemas de la Pontificia Universidad Javeriana, actualmente estoy en décimo semestre y me gradúo al finalizarlo. Realicé un énfasis en Construcción de Software, actualmente estoy terminando el énfasis de Redes y Sistemas Distribuidos. Los lenguajes de programación que manejo son C++, Java, Javascript, HTML, CSS, PHP, SQL. 
